@@ -8,6 +8,7 @@ Durable choices that shape this project. Implementation details live in the code
 - **`hugo.yaml`** is the configuration format. No TOML, no JSON.
 - **Custom first-party layouts.** No third-party theme. Templates follow the Hugo 0.146+ template system (`layouts/` root, `_partials/`, no `_default/`).
 - **Tailwind CSS v4** via the npm CLI, wired through Hugo's `css.TailwindCSS` and the documented build-stats pipeline.
+- **Dependency patches:** npm `overrides` force `postcss-selector-parser` 6.1.5 for `@tailwindcss/typography`, which still pins the vulnerable 6.0.10. Drop the override once the plugin ships a patched pin.
 
 ## Identity
 
