@@ -39,7 +39,7 @@ Only use information that exists in project content or that has been explicitly 
 
 Target Hugo version:
 
-Hugo Extended with deploy support 0.166.0
+Hugo Extended with deploy support 0.169.0
 Local platform: windows/amd64
 
 Hugo version compatibility is a hard requirement.
@@ -50,7 +50,7 @@ Whenever making a Hugo-specific decision:
 2. Prefer the current official Hugo documentation at https://gohugo.io/.
 3. Verify behavior against the installed Hugo CLI when practical.
 4. Do not rely on model memory for Hugo syntax when documentation or CLI help can verify it.
-5. Do not copy old Hugo tutorials without checking that they apply to Hugo 0.166.0.
+5. Do not copy old Hugo tutorials without checking that they apply to Hugo 0.169.0.
 6. Do not introduce deprecated Hugo APIs or legacy template conventions.
 7. When remembered knowledge conflicts with current Hugo documentation or the local CLI, trust the current documentation/CLI.
 
@@ -371,7 +371,7 @@ Deployment target:
 
 GitHub Pages through GitHub Actions.
 
-Pin Hugo to exactly 0.166.0 in CI.
+Pin Hugo to exactly 0.169.0 in CI.
 
 Never use `latest`.
 

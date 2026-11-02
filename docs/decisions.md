@@ -4,7 +4,7 @@ Durable choices that shape this project. Implementation details live in the code
 
 ## Platform
 
-- **Hugo 0.166.0 (Extended, with deploy)** is the project baseline. Version compatibility is a hard requirement; CI pins the exact version.
+- **Hugo 0.169.0 (Extended, with deploy)** is the project baseline. Version compatibility is a hard requirement; CI pins the exact version.
 - **`hugo.yaml`** is the configuration format. No TOML, no JSON.
 - **Custom first-party layouts.** No third-party theme. Templates follow the Hugo 0.146+ template system (`layouts/` root, `_partials/`, no `_default/`).
 - **Tailwind CSS v4** via the npm CLI, wired through Hugo's `css.TailwindCSS` and the documented build-stats pipeline.
